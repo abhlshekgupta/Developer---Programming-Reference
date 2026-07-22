@@ -8,8 +8,8 @@ Perfect for learners, developers, and professionals who want a **one-stop resour
 
 ---
 
-<img width="948" height="754" alt="Screenshot 2026-07-16 172834" src="https://github.com/user-attachments/assets/066f76ac-1797-410c-9738-e1761e8c0c17" />
-<img width="1283" height="848" alt="Screenshot 2026-07-16 172859" src="https://github.com/user-attachments/assets/fd723af2-3412-4737-a0ed-77ad9b644c21" />
+<img width="948" height="754" alt="Screenshot 2026-07-16 172834" src="assets/1.png" />
+<img width="1283" height="848" alt="Screenshot 2026-07-16 172859" src="assets/2.png" />
 
 ---
 
